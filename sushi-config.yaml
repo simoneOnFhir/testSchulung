@@ -3,8 +3,8 @@
 # │  used properties are included. For a list of all supported properties and their functions,     │
 # │  see: https://fshschool.org/docs/sushi/configuration/.                                         │
 # ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
-id: info.gefyra.training
-canonical: http://gefyra.info/training
+id: de.gefyra.MeinErsterIG
+canonical: http://gefyra.de/fhir/MeinErsterIG
 name: SchulungsIG
 title: Schulungs-IG
 description: Beispiel-Implementation-Guide als Ausgangspunkt für eigene FHIR-Profile mit SUSHI und dem IG Publisher
@@ -24,7 +24,8 @@ publisher:
 # package id and the value is the version (or dev/current). For advanced
 # use cases, the value can be an object with keys for id, uri, and version.
 #
-# dependencies:
+dependencies:
+  ufp.core: 0.6.0
 #   hl7.fhir.us.core: 3.1.0
 #   hl7.fhir.us.mcode:
 #     id: mcode
