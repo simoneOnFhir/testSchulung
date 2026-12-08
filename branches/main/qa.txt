@@ -1,0 +1,34 @@
+SchulungsIG : Validation Results
+=========================================
+
+err = 0, warn = 8, info = 2, broken links = 4
+IG Publisher Version: 3.0.9
+Generated Tue Dec 08 14:07:44 UTC 2026. FHIR version 4.0.1 for de.gefyra.MeinErsterIG#0.1.0 (canonical = http://gefyra.de/fhir/MeinErsterIG)
+ Build Errors : 4 / 4 / 0
+ /__w/testSchulung/testSchulung/fsh-generated/resources/ImplementationGuide-de.gefyra.MeinErsterIG : 0 / 3 / 2
+ /__w/testSchulung/testSchulung/fsh-generated/resources/StructureDefinition-MeineAdresse : 0 / 1 / 2
+</table>
+
+== n/a ==
+WARNING: ImplementationGuide: The IG's repository has a script or program in sub-folders: scripts/gh-pages.sh. The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
+WARNING: ImplementationGuide: The IG's repository has 8 scripts or programs in its root folder (/__w/testSchulung/testSchulung): _build.bat, _build.sh, _gencontinuous.bat, _gencontinuous.sh, _genonce.bat, _genonce.sh, _updatePublisher.bat, _updatePublisher.sh. These are accepted for this IG, as you said (-allow-committed-scripts): recorded in /root/.fhir/fhir-settings.json, so you won't be asked again for this IG. Their content hasn't been checked. Note that in a future version of the IG Publisher, the ci-build will refuse to build an IG that has these, whatever you accept here
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource StructureDefinition/MeineAdresse.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+ERROR: de/downloads.html#/html/body/div/div/div/div/div/ul/li/a at Line 184, column 22: The link '../definitions.json.zip' for "JSON" cannot be resolved
+ERROR: de/downloads.html#/html/body/div/div/div/div/div/ul/li/a at Line 184, column 67: The link '../definitions.xml.zip' for "XML" cannot be resolved
+ERROR: de/downloads.html#/html/body/div/div/div/div/div/ul/li/a at Line 185, column 19: The link '../examples.json.zip' for "JSON" cannot be resolved
+ERROR: de/downloads.html#/html/body/div/div/div/div/div/ul/li/a at Line 185, column 61: The link '../examples.xml.zip' for "XML" cannot be resolved
+WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in the produced implementation guide
+
+
+== fsh-generated/resources/ImplementationGuide-de.gefyra.MeinErsterIG.json ==
+WARNING: ImplementationGuide/de.gefyra.MeinErsterIG: ImplementationGuide.language: Code in der Erweiterung gefunden, jedoch: Resolved system urn:ietf:bcp:47, but the definition is only a fragment, so the code has not been validated
+WARNING: ImplementationGuide/de.gefyra.MeinErsterIG: ImplementationGuide.dependsOn[2].uri: Canonical URL 'http://fhir.org/packages/ufp.core/ImplementationGuide/ufp.core' kann nicht aufgelöst werden
+WARNING: ImplementationGuide/de.gefyra.MeinErsterIG: ImplementationGuide.dependsOn[2]: The canonical URL http://fhir.org/packages/ufp.core/ImplementationGuide/ufp.core doesn't point to an actual ImplementationGuide resource
+INFORMATION: Resource: The resource ImplementationGuide/de.gefyra.MeinErsterIG could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-MeineAdresse.json ==
+INFORMATION: Resource: The resource StructureDefinition/MeineAdresse could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://gefyra.de/fhir/MeinErsterIG/StructureDefinition/MeineAdresse'): The Implementation Guide contains no examples for this data type profile
+
+

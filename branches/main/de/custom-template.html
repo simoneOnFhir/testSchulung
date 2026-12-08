@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Custom Template - Schulungs-IG v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	
+<link href="assets/css/custom.css" rel="stylesheet"/>
+<meta name="description" content="Beispiel-Implementation-Guide als Ausgangspunkt für eigene FHIR-Profile mit SUSHI und dem IG Publisher"/>
+<!-- Color of the browser bar on phones; keep in sync with --brand-color in custom.css -->
+<meta name="theme-color" content="#d32e22"/>
+<style>#segment-breadcrumb::before { content: "Entwurf – dieser Implementation Guide ist ein Arbeitsstand und kann sich jederzeit ändern."; }</style>
+
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"3"}
+    h3,h4,h5,h6{--heading-prefix:"3"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        
+        <div id="project-nav">
+          <a id="project-logo" no-external="true" href="https://gefyra.info/">
+            <img height="50" alt="Gefyra" src="assets/images/gefyra-logo.png"/>
+          </a>
+        </div>
+        <div id="ig-badges">
+          <span class="ig-badge ig-badge-draft" title="ImplementationGuide.status">draft</span>
+        </div>
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Schulungs-IG</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Startseite</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artefakte</a>
+  </li>
+  <li>
+    <a href="downloads.html">Downloads</a>
+  </li>
+  <li>
+    <a href="custom-template.html">Template</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Custom Template</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<style type="text/css">
+h2:before{color:silver;counter-increment:section;content:var(--heading-prefix) " ";}
+h3:before{color:silver;counter-increment:sub-section;content:var(--heading-prefix) "." counter(sub-section) " ";}
+h4:before{color:silver;counter-increment:composite;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) " ";}
+h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) " ";}
+h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
+</style>
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Schulungs-IG - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://gefyra.de/fhir/MeinErsterIG/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <h2>Custom Template</h2>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <p><!-- white space is critical inside of capture --></p>
+<div class="markdown-toc">
+<ul id="markdown-toc">
+  <li><a href="#logo" id="markdown-toc-logo">Logo</a></li>
+  <li><a href="#links-in-the-header" id="markdown-toc-links-in-the-header">Links in the header</a></li>
+  <li><a href="#draft-banner" id="markdown-toc-draft-banner">Draft banner</a></li>
+  <li><a href="#colors" id="markdown-toc-colors">Colors</a></li>
+  <li><a href="#note-boxes" id="markdown-toc-note-boxes">Note boxes</a></li>
+  <li><a href="#open-items" id="markdown-toc-open-items">Open items</a></li>
+  <li><a href="#tables" id="markdown-toc-tables">Tables</a></li>
+  <li><a href="#footer" id="markdown-toc-footer">Footer</a></li>
+  <li><a href="#head-of-the-page" id="markdown-toc-head-of-the-page">Head of the page</a></li>
+  <li><a href="#going-further" id="markdown-toc-going-further">Going further</a></li>
+</ul>
+
+</div>
+<p>This IG has a template of its own, in <code class="language-plaintext highlighter-rouge">custom-template/</code>. It builds on the standard template and only adds to it. This page shows what it adds and where to change it; <code class="language-plaintext highlighter-rouge">custom-template/README.md</code> has the details.</p>
+
+<p>To remove the page, delete <code class="language-plaintext highlighter-rouge">input/pagecontent/custom-template.md</code> and its entry under <code class="language-plaintext highlighter-rouge">menu:</code> in <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>.</p>
+
+<h3 id="logo">Logo</h3>
+
+<p>The logo at the top left comes from <code class="language-plaintext highlighter-rouge">custom-template/package/includes/fragment-header.html</code>. The image is <code class="language-plaintext highlighter-rouge">custom-template/package/content/assets/images/gefyra-logo.png</code>. To use another logo, put the file next to it and change <code class="language-plaintext highlighter-rouge">src</code>, <code class="language-plaintext highlighter-rouge">alt</code> and the link in the include.</p>
+
+<p>Next to the logo, badges show the IG's <code class="language-plaintext highlighter-rouge">status</code> and, if it is set, <code class="language-plaintext highlighter-rouge">experimental</code> from <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>. They come from the same include and update with every build.</p>
+
+<h3 id="links-in-the-header">Links in the header</h3>
+
+<p>The template has an empty include <code class="language-plaintext highlighter-rouge">header-links.html</code> next to the logo. An IG fills it with its own <code class="language-plaintext highlighter-rouge">input/includes/header-links.html</code>: an IG's includes win over the template's. That way several IGs can share one template and still differ in small things. Try it with a file like this:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>&lt;span class="header-links-label"&gt;Builds on:&lt;/span&gt; &lt;a href="https://example.org/fhir/base-ig"&gt;Base IG&lt;/a&gt;
+</code></pre></div></div>
+
+<h3 id="draft-banner">Draft banner</h3>
+
+<p>As long as <code class="language-plaintext highlighter-rouge">releaseLabel</code> in <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code> is <code class="language-plaintext highlighter-rouge">ci-build</code> or <code class="language-plaintext highlighter-rouge">status</code> is <code class="language-plaintext highlighter-rouge">draft</code>, a bar under the menu says that this is a draft, on every page, including the generated ones. The text is set per language in <code class="language-plaintext highlighter-rouge">custom-template/package/includes/fragment-css.html</code>, the look in <code class="language-plaintext highlighter-rouge">custom.css</code> (<code class="language-plaintext highlighter-rouge">#segment-breadcrumb::before</code>). It is left out when printing.</p>
+
+<h3 id="colors">Colors</h3>
+
+<p>The colors are CSS variables at the top of <code class="language-plaintext highlighter-rouge">custom-template/package/content/assets/css/custom.css</code>. The standard template styles everything through such variables, so changing a value there restyles the whole IG.</p>
+
+<table class="grid">
+  <tr><th>Variable</th><th>Used for</th><th>Color</th></tr>
+  <tr><td><code>--brand-color</code></td><td>Links, menu hover, the line under the header</td><td style="background-color: var(--brand-color)"> </td></tr>
+  <tr><td><code>--brand-color-dark</code></td><td>Link hover, the active menu item</td><td style="background-color: var(--brand-color-dark)"> </td></tr>
+  <tr><td><code>--brand-text-color</code></td><td>Menu bar, title and status in the header, footer</td><td style="background-color: var(--brand-text-color)"> </td></tr>
+</table>
+
+<h3 id="note-boxes">Note boxes</h3>
+
+<p><code class="language-plaintext highlighter-rouge">custom-template/package/includes/custom-note.html</code> is an include of the template's own. Any page can use it:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>{% include custom-note.html title="Note" text="Only for **German** systems." %}
+</code></pre></div></div>
+
+<div class="custom-note">
+<p class="custom-note-title">Note</p>
+<p>Only for <strong>German</strong> systems.</p>
+
+</div>
+
+<p>Without a title:</p>
+
+<div class="custom-note">
+
+<p>The text is Markdown, so <strong>bold</strong>, <code class="language-plaintext highlighter-rouge">code</code> and <a href="index.html">links</a> work.</p>
+
+</div>
+
+<h3 id="open-items">Open items</h3>
+
+<p><code class="language-plaintext highlighter-rouge">custom-template/package/includes/open-item.html</code> marks what is still open or only assumed. Each box gets an anchor, so other pages and issues can link to it:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>{% include open-item.html title="Paging" text="Whether servers **SHALL** support `_count` is still open." %}
+{% include open-item.html kind="assumption" text="Clients send `Accept: application/fhir+json`." %}
+</code></pre></div></div>
+
+<div class="open-item" id="oi-paging">
+<p class="open-item-head"><span class="open-item-label">Offener Punkt</span> <span class="open-item-title">Paging</span></p>
+<div class="open-item-text"><p>Whether servers <strong>SHALL</strong> support <code class="language-plaintext highlighter-rouge">_count</code> is still open.</p>
+</div>
+</div>
+
+<div class="open-item assumption" id="oi-clients-send-accept-application-fhir-json">
+<p class="open-item-head"><span class="open-item-label">Annahme</span></p>
+<div class="open-item-text"><p>Clients send <code class="language-plaintext highlighter-rouge">Accept: application/fhir+json</code>.</p>
+</div>
+</div>
+
+<p>A link to the first box: <a href="#oi-paging">Paging</a>. Longer text goes into a <code class="language-plaintext highlighter-rouge">capture</code> block first, see the comment at the top of the include.</p>
+
+<h3 id="tables">Tables</h3>
+
+<p>Tables written in Markdown get borders and striped rows from <code class="language-plaintext highlighter-rouge">custom.css</code>. The tables the publisher generates keep their own look.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Element</th>
+      <th>Must Support</th>
+      <th>Note</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">identifier</code></td>
+      <td>yes</td>
+      <td>at least one</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">name</code></td>
+      <td>yes</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">telecom</code></td>
+      <td>no</td>
+      <td> </td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="footer">Footer</h3>
+
+<p>The link to gefyra.info at the end of the footer comes from <code class="language-plaintext highlighter-rouge">custom-template/package/includes/_append.fragment-footer.html</code>. Its name starts with <code class="language-plaintext highlighter-rouge">_append.</code>, so it is added to the standard template's footer instead of replacing it.</p>
+
+<p>Two more links appear on their own: <em>Privacy</em> once the IG has a page <code class="language-plaintext highlighter-rouge">privacy.html</code> (add <code class="language-plaintext highlighter-rouge">input/pagecontent/privacy.md</code> and list it in the menu), and <em>Source</em> when the IG is built from a git repository with a remote.</p>
+
+<h3 id="head-of-the-page">Head of the page</h3>
+
+<p><code class="language-plaintext highlighter-rouge">fragment-css.html</code> is the one place in the HTML <code class="language-plaintext highlighter-rouge">&lt;head&gt;</code> that a child template can add to. Besides loading <code class="language-plaintext highlighter-rouge">custom.css</code>, it sets the page description for search engines (from the IG's <code class="language-plaintext highlighter-rouge">description</code>) and the color of the browser bar on phones. For your own favicon, put a PNG named <code class="language-plaintext highlighter-rouge">favicon.png</code> into <code class="language-plaintext highlighter-rouge">custom-template/package/content/assets/ico/</code>; the base template already links it.</p>
+
+<h3 id="going-further">Going further</h3>
+
+<p>Any file of the standard template can be overridden by putting a file of the same name into the same place under <code class="language-plaintext highlighter-rouge">custom-template/package/</code>. After a build, <code class="language-plaintext highlighter-rouge">template/</code> shows the merged result — the place to look for what there is to override.</p>
+
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://gefyra.de/">Gefyra GmbH</a>.  
+          Package de.gefyra.MeinErsterIG#0.1.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Erstellt 
+  <span title="2026-12-08 14:07:00 +0000">
+    2026-12-08
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 
+                
+
+                 | <a style="color: var(--footer-hyperlink-text-color)" href="https://gefyra.info/">gefyra.info</a>
+                 | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" rel="noopener" href="">Quelltext</a>
+
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

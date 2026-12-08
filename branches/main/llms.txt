@@ -1,0 +1,19 @@
+# de.gefyra.MeinErsterIG#0.1.0: Schulungs-IG(de)
+
+## Pages
+
+* [Home](de/index.md)
+* [Downloads](de/downloads.md)
+* [Changelog](de/changelog.md)
+* [Artefaktübersicht](de/artifacts.md)
+* [Custom Template](de/custom-template.md)
+
+## Resources
+
+### Complex-type Profiles
+
+* [Adress-Profil mit Planet-Extension](de/StructureDefinition-MeineAdresse.md)
+
+### ImplementationGuides
+
+* [Schulungs-IG](de/ImplementationGuide-de.gefyra.MeinErsterIG.md)

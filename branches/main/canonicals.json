@@ -1,0 +1,14 @@
+[{
+  "id" : "de.gefyra.MeinErsterIG",
+  "type" : "ImplementationGuide",
+  "url" : "http://gefyra.de/fhir/MeinErsterIG/ImplementationGuide/de.gefyra.MeinErsterIG",
+  "version" : "0.1.0",
+  "name" : "SchulungsIG"
+},
+{
+  "id" : "MeineAdresse",
+  "type" : "StructureDefinition",
+  "url" : "http://gefyra.de/fhir/MeinErsterIG/StructureDefinition/MeineAdresse",
+  "version" : "0.1.0",
+  "name" : "MeineAdresse"
+}]

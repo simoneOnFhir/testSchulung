@@ -1,0 +1,187 @@
+{
+  "date" : "Tue, 08 Dec, 2026 14:07:02 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-de.gefyra.MeinErsterIG.json",
+    "size" : 2004,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 26,
+      "length" : 16
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 27,
+      "length" : 9
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 27,
+      "length" : 64
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 3107
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 31,
+      "length" : 74
+    },
+    {
+      "activity" : "generate2",
+      "start" : 33,
+      "length" : 69
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 41,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-MeineAdresse.json",
+    "size" : 959,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 26,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 26,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 26,
+      "length" : 25
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 27,
+      "length" : 69
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 536
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 31,
+      "length" : 44
+    },
+    {
+      "activity" : "generate2",
+      "start" : 33,
+      "length" : 957
+    },
+    {
+      "activity" : "generate2",
+      "start" : 34,
+      "length" : 549
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 38,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 53,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 34,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/menu.xml",
+    "size" : 1170
+  },
+  {
+    "name" : "/input/pagecontent/custom-template.md",
+    "size" : 4992,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 34,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 113,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 34,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/changelog.md",
+    "size" : 24
+  },
+  {
+    "name" : "/input/pagecontent/downloads.md",
+    "size" : 708,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 34,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/template/config",
+    "size" : 0
+  },
+  {
+    "name" : "/template/config/_config.yml",
+    "size" : 140,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 34,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 216
+  },
+  {
+    "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
+    "size" : 4240,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 34,
+      "length" : 1
+    }]
+  }]
+}
